@@ -17,7 +17,8 @@ COMP337 Database Management Systems - Term Project Part 1
 - Muhammed Nihat Yesiltepe (@nihatyesiltepe)
 
 ## Collaboration
-We developed and tested this project together on the same computer. The source files were uploaded to GitHub using a co-authored commit.
+We worked on this project together and successfully testedthe program on both of our computers. We uploaded the source files to GitHub with a co-authored commit.
+
 ## How to Run
 
 1. Open SQL Server Management Studio (SSMS).
